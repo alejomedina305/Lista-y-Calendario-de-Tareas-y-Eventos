@@ -1,31 +1,38 @@
-/* 1. VERDE SAUCE (Original Restaurado) */
+/* ==========================================================================
+   1. VARIABLES DE ENTORNO Y PALETAS DE COLORES (TEMAS DINÁMICOS)
+   ========================================================================== */
+
+/* --- TEMA ORIGINAL: VERDE SAUCE --- 
+   Se aplica por defecto al 'body' y también explícitamente cuando data-theme es "green" */
 body, body[data-theme="green"] {
-    --bg-cozy: #faf8f2;
-    --card-bg: #ffffff;
-    --text-dark: #2c352e;
-    --text-muted: #6e7c71;
-    --green-sage: #607d67;
-    --green-forest: #435e49;
-    --border-soft: #e4ebe6;
-    --accent-pastel: #f3ede2;
-    --table-stripe: #f7faf8;
-    /* Variables de Calendario */
-    --cal-day-bg: #fafaf9;
-    --cal-today-border: var(--green-sage);
-    --cal-today-bg: #e2f3e5;
+    /* Tonos base de la interfaz (Fondos y Textos) */
+    --bg-cozy: #faf8f2;         /* Fondo general cálido/crema */
+    --card-bg: #ffffff;         /* Fondo de las tarjetas contenedor */
+    --text-dark: #2c352e;       /* Texto principal (alto contraste) */
+    --text-muted: #6e7c71;      /* Texto secundario o leyendas descritas */
+    --green-sage: #607d67;      /* Verde Sage (Botones primarios, cabeceras de tabla) */
+    --green-forest: #435e49;    /* Verde Bosque (Títulos e identidad visual) */
+    --border-soft: #e4ebe6;     /* Bordes sutiles de separación */
+    --accent-pastel: #f3ede2;   /* Color de acento suave para hovers */
+    --table-stripe: #f7faf8;    /* Color para las filas intercaladas de la tabla */
+    
+    /* Variables específicas del Calendario */
+    --cal-day-bg: #fafaf9;        /* Fondo por defecto de un día vacío */
+    --cal-today-border: var(--green-sage); /* Borde del día actual */
+    --cal-today-bg: #e2f3e5;      /* Fondo destacado para el día de hoy */
     --cal-today-text: var(--text-dark);
-    --cal-log-bg: #eef5f9;
+    --cal-log-bg: #eef5f9;        /* Día con bitácora/registro diario */
     --cal-log-border: #d3e4ee;
     --cal-log-text: #407a3b;
-    --cal-event-bg: #eef5f9;
+    --cal-event-bg: #eef5f9;      /* Día con evento programado */
     --cal-event-border: #d3e4ee;
     --cal-event-text: #407a3b;
-    --cal-both-bg: #f7ede2;
+    --cal-both-bg: #f7ede2;       /* Día con AMBOS (Evento + Registro) */
     --cal-both-border: #f5cac3;
     --cal-both-text: #91533d;
 }
 
-/* 2. BRISA AZUL */
+/* --- TEMA 2: BRISA AZUL --- */
 body[data-theme="blue"] {
     --bg-cozy: #edf3f6;
     --card-bg: #ffffff;
@@ -36,7 +43,7 @@ body[data-theme="blue"] {
     --border-soft: #d2dee3;
     --accent-pastel: #e1ebf0;
     --table-stripe: #f4f8fa;
-    /* Variables de Calendario */
+    /* Calendario */
     --cal-day-bg: #f4f8fa;
     --cal-today-border: var(--green-sage);
     --cal-today-bg: #e1ebf0;
@@ -52,7 +59,7 @@ body[data-theme="blue"] {
     --cal-both-text: #593d73;
 }
 
-/* 3. ARENA DORADO */
+/* --- TEMA 3: ARENA DORADO --- */
 body[data-theme="gold"] {
     --bg-cozy: #faf4ea;
     --card-bg: #ffffff;
@@ -63,7 +70,7 @@ body[data-theme="gold"] {
     --border-soft: #ebdcc5;
     --accent-pastel: #f8eee0;
     --table-stripe: #fdfbf7;
-    /* Variables de Calendario */
+    /* Calendario */
     --cal-day-bg: #fdfbf7;
     --cal-today-border: var(--green-sage);
     --cal-today-bg: #f8eee0;
@@ -79,7 +86,7 @@ body[data-theme="gold"] {
     --cal-both-text: #2e5e3b;
 }
 
-/* 4. ROSA VIEJO */
+/* --- TEMA 4: ROSA VIEJO --- */
 body[data-theme="rose"] {
     --bg-cozy: #fcf4f4;
     --card-bg: #ffffff;
@@ -90,7 +97,7 @@ body[data-theme="rose"] {
     --border-soft: #eed7d7;
     --accent-pastel: #f7eaea;
     --table-stripe: #fffafb;
-    /* Variables de Calendario */
+    /* Calendario */
     --cal-day-bg: #fffafb;
     --cal-today-border: var(--green-sage);
     --cal-today-bg: #f7eaea;
@@ -106,18 +113,18 @@ body[data-theme="rose"] {
     --cal-both-text: #295c34;
 }
 
-/* 5. NOCHE BOSQUE (Oscuro Verde) */
+/* --- TEMA 5: NOCHE BOSQUE (Modo Oscuro Verde) --- */
 body[data-theme="dark-green"] {
     --bg-cozy: #161a17;
     --card-bg: #1e2420;
     --text-dark: #ecf3ee;
     --text-muted: #8fa394;
     --green-sage: #52735b;
-    --green-forest: #86b390;
+    --green-forest: #86b390; /* Inversión de jerarquía para legibilidad en fondo oscuro */
     --border-soft: #2d3630;
     --accent-pastel: #252d28;
     --table-stripe: #222a25;
-    /* Variables de Calendario */
+    /* Calendario */
     --cal-day-bg: #232a25;
     --cal-today-border: var(--green-sage);
     --cal-today-bg: #313d35;
@@ -133,7 +140,7 @@ body[data-theme="dark-green"] {
     --cal-both-text: #ffd3a6;
 }
 
-/* 6. NOCHE PROFUNDA (Oscuro Azul) */
+/* --- TEMA 6: NOCHE PROFUNDA (Modo Oscuro Azul) --- */
 body[data-theme="dark-blue"] {
     --bg-cozy: #12161a;
     --card-bg: #1a2026;
@@ -144,7 +151,7 @@ body[data-theme="dark-blue"] {
     --border-soft: #252f38;
     --accent-pastel: #202830;
     --table-stripe: #1e252c;
-    /* Variables de Calendario */
+    /* Calendario */
     --cal-day-bg: #202830;
     --cal-today-border: var(--green-sage);
     --cal-today-bg: #293642;
@@ -160,7 +167,7 @@ body[data-theme="dark-blue"] {
     --cal-both-text: #fca6f0;
 }
 
-/* 7. NOCHE CARBÓN (Oscuro Neutral) */
+/* --- TEMA 7: NOCHE CARBÓN (Modo Oscuro Neutral) --- */
 body[data-theme="dark-charcoal"] {
     --bg-cozy: #181818;
     --card-bg: #212121;
@@ -171,7 +178,7 @@ body[data-theme="dark-charcoal"] {
     --border-soft: #333333;
     --accent-pastel: #2a2a2a;
     --table-stripe: #282828;
-    /* Variables de Calendario */
+    /* Calendario */
     --cal-day-bg: #282828;
     --cal-today-border: #ffffff;
     --cal-today-bg: #383838;
@@ -187,106 +194,142 @@ body[data-theme="dark-charcoal"] {
     --cal-both-text: #ffaae2;
 }
 
-/* ==========================================
-   ESTILOS GENERALES Y MAQUETACIÓN
-   ========================================== */
+/* ==========================================================================
+   2. ESTILOS GENERALES Y MAQUETACIÓN BASE
+   ========================================================================== */
+
 body {
     background-color: var(--bg-cozy);
     color: var(--text-dark);
     font-family: 'Segoe UI', Roboto, sans-serif;
-    margin: 0; padding: 0;
-    transition: background-color 0.25s, color 0.25s;
+    margin: 0; 
+    padding: 0;
+    /* Transición suave para evitar parpadeos bruscos al cambiar de tema */
+    transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-.header-container { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+/* Cabecera superior que distribuye título y selector de temas a los extremos */
+.header-container { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    width: 100%; 
+}
+
 .main-header {
+    /* Degradado sutil que se adapta automáticamente según las variables del tema */
     background: linear-gradient(to right, var(--accent-pastel), var(--bg-cozy));
     padding: 25px 40px;
     border-bottom: 1px solid var(--border-soft);
 }
-.main-header h1 { margin: 0; color: var(--green-forest); font-size: 1.8rem; }
-.main-header p { margin: 5px 0 0 0; color: var(--text-muted); font-size: 0.95rem; }
 
-/* MENÚ DESPLEGABLE DE TEMAS */
-.theme-switcher-container { position: relative; display: inline-block; }
+.main-header h1 { 
+    margin: 0; 
+    color: var(--green-forest); 
+    font-size: 1.8rem; 
+}
+
+.main-header p { 
+    margin: 5px 0 0 0; 
+    color: var(--text-muted); 
+    font-size: 0.95rem; 
+}
+
+/* ==========================================================================
+   3. MENÚ DESPLEGABLE DEL SELECTOR DE TEMAS
+   ========================================================================== */
+
+.theme-switcher-container { 
+    position: relative; 
+    display: inline-block; 
+}
+
+/* Botón flotante circular (disparador del menú) */
 .theme-btn {
-    background: var(--card-bg); border: 1px solid var(--border-soft);
-    font-size: 1.3rem; padding: 10px; border-radius: 50%; cursor: pointer;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.04); color: var(--text-dark);
-    aspect-ratio: 1 / 1;
-    padding-left: 14px;
-    padding-right: 14px;
-}
-.theme-dropdown {
-    display: none; position: absolute; right: 0; top: 52px;
-    background: var(--card-bg); border: 1px solid var(--border-soft);
-    border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,0.15);
-    z-index: 200; min-width: 180px; padding: 6px 0;
-}
-.dropdown-section-title {
-    font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px;
-    color: var(--text-muted); padding: 6px 15px 2px 15px; font-weight: 700;
-}
-.theme-dropdown button {
-    width: 100%; padding: 8px 15px; background: none; border: none;
-    text-align: left; cursor: pointer; font-size: 0.9rem;
-    color: var(--text-dark); font-weight: 500;
-}
-.theme-dropdown button:hover { background: var(--bg-cozy); }
-
-/* CONTENEDOR FLEX REPARADO PARA ÁMBITOS */
-.tags-container { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; width: 100%; }
-.tag-ambito, .tag-subambito {
-    display: inline-flex; align-items: center; padding: 5px 10px;
-    border-radius: 6px; font-size: 0.78rem; font-weight: 600; line-height: 1;
-}
-.tag-subambito { font-weight: 500; border-radius: 12px; }
-
-/* REGLAS DEL DASHBOARD */
-.dashboard-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 30px; padding: 30px; }
-@media(max-width: 900px) { .dashboard-grid { grid-template-columns: 1fr; } }
-
-.panel-tareas, .panel-lateral { display: flex; flex-direction: column; gap: 25px; }
-.panel-header { display: flex; justify-content: space-between; align-items: center; }
-.panel-header h2 { margin: 0; color: var(--green-forest); }
-
-.card {
-    background: var(--card-bg); border-radius: 14px; padding: 25px;
-    border: 1px solid var(--border-soft); transition: background-color 0.25s;
-}
-.card h3 { margin-top: 0; color: var(--green-forest); border-bottom: 1px solid var(--border-soft); padding-bottom: 10px; }
-
-/* TABLA COZY */
-.tabla {
-    width: 100%; border-collapse: separate; border-spacing: 0;
-    background: var(--card-bg); border-radius: 12px; overflow: hidden;
+    background: var(--card-bg); 
     border: 1px solid var(--border-soft);
+    font-size: 1.3rem; 
+    border-radius: 50%; 
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04); 
+    color: var(--text-dark);
+    aspect-ratio: 1 / 1; /* Asegura un círculo perfecto */
+    padding: 10px 14px;
 }
-.tabla th, .tabla td { padding: 15px 18px; text-align: left; }
-.tabla th { background-color: var(--green-sage); color: white; font-weight: 500; font-size: 0.9rem; }
-.tabla td { border-bottom: 1px solid var(--border-soft); font-size: 0.95rem; color: var(--text-dark); }
-.tabla tr:last-child td { border-bottom: none; }
-.tabla tr:nth-child(even) td { background-color: var(--table-stripe); }
-.tabla tr:hover td { background-color: var(--accent-pastel); }
-.fila-completada .actividad-texto { text-decoration: line-through; color: var(--text-muted); opacity: 0.6; }
 
-/* COMPONENTES DE FORMULARIOS */
-.btn { padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border-soft); background: var(--accent-pastel); color: var(--text-dark); cursor: pointer; font-size: 0.9rem; font-weight: 500; }
-.btn-primary { background: var(--green-sage); color: white; border: none; }
-.btn-primary:hover { background: var(--green-forest); }
-.btn-secondary { background: var(--accent-pastel); color: var(--text-dark); }
-.btn-icon { background: none; border: none; cursor: pointer; font-size: 1.1rem; }
-.text-danger { color: #b85c5c; }
-.btn-link-danger { background:none; border:none; color:#b85c5c; cursor:pointer; font-size: 0.85rem; }
-.cozy-checkbox { width: 22px; height: 22px; accent-color: var(--green-sage); cursor: pointer; }
+/* Caja del menú flotante (se controla con JS cambiando a display: block) */
+.theme-dropdown {
+    display: none; 
+    position: absolute; 
+    right: 0; 
+    top: 52px;
+    background: var(--card-bg); 
+    border: 1px solid var(--border-soft);
+    border-radius: 10px; 
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    z-index: 200; 
+    min-width: 180px; 
+    padding: 6px 0;
+}
 
-/* CONTENEDOR DE EVENTOS */
-.inline-form { display: flex; gap: 10px; margin-bottom: 15px; }
-.inline-form input { flex: 1; padding: 8px; border: 1px solid var(--border-soft); border-radius: 6px; background: var(--card-bg); color: var(--text-dark); }
-.lista-eventos { list-style: none; padding: 0; margin: 0; }
-.lista-eventos li { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px dashed var(--border-soft); font-size: 0.9rem; color: var(--text-dark); }
+/* Separadores internos del menú (Claros vs Oscuros) */
+.dropdown-section-title {
+    font-size: 0.75rem; 
+    text-transform: uppercase; 
+    letter-spacing: 0.5px;
+    color: var(--text-muted); 
+    padding: 6px 15px 2px 15px; 
+    font-weight: 700;
+}
 
-/* PALETA DE COLOR DE ELEMENTOS INTERNOS INTERCAMBIABLES */
+/* Botones de opción dentro del menú de temas */
+.theme-dropdown button {
+    width: 100%; 
+    padding: 8px 15px; 
+    background: none; 
+    border: none;
+    text-align: left; 
+    cursor: pointer; 
+    font-size: 0.9rem;
+    color: var(--text-dark); 
+    font-weight: 500;
+}
+
+.theme-dropdown button:hover { 
+    background: var(--bg-cozy); 
+}
+
+/* ==========================================================================
+   4. COMPONENTES REUTILIZABLES: ÁMBITOS, BADGES Y BOTONES
+   ========================================================================== */
+
+/* Contenedor flexible para albergar múltiples etiquetas */
+.tags-container { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 6px; 
+    align-items: center; 
+    width: 100%; 
+}
+
+/* Etiquetas base de Ámbitos (Áreas de vida o categorías) */
+.tag-ambito, .tag-subambito {
+    display: inline-flex; 
+    align-items: center; 
+    padding: 5px 10px;
+    border-radius: 6px; 
+    font-size: 0.78rem; 
+    font-weight: 600; 
+    line-height: 1;
+}
+
+/* Subámbitos: esquinas más redondeadas para diferenciarse visualmente */
+.tag-subambito { 
+    font-weight: 500; 
+    border-radius: 12px; 
+}
+
+/* Paletas fijas independientes del tema general (útiles para categorizar por colores) */
 .palette-sage { background-color: #e2ece5 !important; color: #3e5a45 !important; border: 1px solid #cbdcd0; }
 .palette-rose { background-color: #fceeed !important; color: #8a4f4f !important; border: 1px solid #f7d6d6; }
 .palette-gold { background-color: #fdf6ec !important; color: #8a6d3b !important; border: 1px solid #f5e7d3; }
@@ -294,40 +337,217 @@ body {
 .palette-lavender { background-color: #f5f0f9 !important; color: #644a7b !important; border: 1px solid #ebdff2; }
 .palette-terracotta { background-color: #fbf2ee !important; color: #91533d !important; border: 1px solid #f4dbd2; }
 
-/* BADGES ESTADO */
+/* Estados de las tareas (Kanban / Listas) */
 .badge { padding: 4px 10px; border-radius: 12px; font-size: 0.8rem; font-weight: 600; display: inline-block; }
 .estado-pendiente { background: #f5e6d3; color: #a66e2e; }
 .estado-empezado { background: #e2f0fd; color: #2b6cb0; }
 .estado-en-progreso { background: #eef2f7; color: #4a5568; }
 .estado-completado { background: #dceade; color: #487352; }
 
-/* ==========================================
-   CALENDARIO DINÁMICO REPARADO
-   ========================================== */
-.calendar-header-controls { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
-.calendar-header-controls h3 { color: var(--green-forest) !important; border: none !important; padding: 0 !important; margin: 0 !important; }
-.btn-nav { background: none; border: none; font-size: 1.1rem; cursor: pointer; color: var(--green-sage); padding: 5px 10px; }
+/* Botones de control */
+.btn { 
+    padding: 8px 16px; 
+    border-radius: 8px; 
+    border: 1px solid var(--border-soft); 
+    background: var(--accent-pastel); 
+    color: var(--text-dark); 
+    cursor: pointer; 
+    font-size: 0.9rem; 
+    font-weight: 500; 
+}
 
-.calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; text-align: center; font-size: 0.85rem; }
-.calendar-day-header { font-weight: bold; color: var(--green-sage); padding-bottom: 5px; }
+.btn-primary { background: var(--green-sage); color: white; border: none; }
+.btn-primary:hover { background: var(--green-forest); }
+.btn-secondary { background: var(--accent-pastel); color: var(--text-dark); }
+.btn-icon { background: none; border: none; cursor: pointer; font-size: 1.1rem; }
+.text-danger { color: #b85c5c; }
+.btn-link-danger { background:none; border:none; color:#b85c5c; cursor:pointer; font-size: 0.85rem; }
 
+/* Checkbox personalizado de diseño amplio y cómodo */
+.cozy-checkbox { 
+    width: 22px; 
+    height: 22px; 
+    accent-color: var(--green-sage); /* Sigue el color primario del tema activo */
+    cursor: pointer; 
+}
+
+/* ==========================================================================
+   5. DISTRIBUCIÓN DEL DASHBOARD (GRID PRINCIPAL)
+   ========================================================================== */
+
+.dashboard-grid { 
+    display: grid; 
+    grid-template-columns: 2fr 1fr; /* Relación 66% izquierda (Tareas) y 33% derecha (Lateral) */
+    gap: 30px; 
+    padding: 30px; 
+}
+
+/* Media Query: si la pantalla mide 900px o menos, el dashboard pasa a una sola columna */
+@media(max-width: 900px) { 
+    .dashboard-grid { grid-template-columns: 1fr; } 
+}
+
+.panel-tareas, .panel-lateral { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 25px; 
+}
+
+.panel-header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.panel-header h2 { 
+    margin: 0; 
+    color: var(--green-forest); 
+}
+
+/* Tarjeta contenedora base */
+.card {
+    background: var(--card-bg); 
+    border-radius: 14px; 
+    padding: 25px;
+    border: 1px solid var(--border-soft); 
+    transition: background-color 0.25s;
+}
+
+.card h3 { 
+    margin-top: 0; 
+    color: var(--green-forest); 
+    border-bottom: 1px solid var(--border-soft); 
+    padding-bottom: 10px; 
+}
+
+/* ==========================================================================
+   6. TABLA DE TAREAS Y ACTIVIDADES
+   ========================================================================== */
+
+.tabla {
+    width: 100%; 
+    border-collapse: separate; /* Permite aplicar border-radius al contenedor sin colapsar */
+    border-spacing: 0;
+    background: var(--card-bg); 
+    border-radius: 12px; 
+    overflow: hidden; /* Mantiene las esquinas de las celdas recortadas al radio del borde */
+    border: 1px solid var(--border-soft);
+}
+
+.tabla th, .tabla td { 
+    padding: 15px 18px; 
+    text-align: left; 
+}
+
+.tabla th { 
+    background-color: var(--green-sage); 
+    color: white; 
+    font-weight: 500; 
+    font-size: 0.9rem; 
+}
+
+.tabla td { 
+    border-bottom: 1px solid var(--border-soft); 
+    font-size: 0.95rem; 
+    color: var(--text-dark); 
+}
+
+.tabla tr:last-child td { 
+    border-bottom: none; /* Elimina la línea final innecesaria */
+}
+
+.tabla tr:nth-child(even) td { 
+    background-color: var(--table-stripe); /* Filas cebra */
+}
+
+.tabla tr:hover td { 
+    background-color: var(--accent-pastel); /* Feedback visual al pasar el cursor */
+}
+
+/* Estilo para tachar filas completadas */
+.fila-completada .actividad-texto { 
+    text-decoration: line-through; 
+    color: var(--text-muted); 
+    opacity: 0.6; 
+}
+
+/* Formulario rápido para eventos simples */
+.inline-form { display: flex; gap: 10px; margin-bottom: 15px; }
+.inline-form input { flex: 1; padding: 8px; border: 1px solid var(--border-soft); border-radius: 6px; background: var(--card-bg); color: var(--text-dark); }
+
+.lista-eventos { list-style: none; padding: 0; margin: 0; }
+.lista-eventos li { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px dashed var(--border-soft); font-size: 0.9rem; color: var(--text-dark); }
+
+/* ==========================================================================
+   7. CALENDARIO DINÁMICO
+   ========================================================================== */
+
+.calendar-header-controls { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-bottom: 15px; 
+}
+
+/* Reseteo de estilos heredados de .card h3 para mantener el flujo en la cabecera del calendario */
+.calendar-header-controls h3 { 
+    color: var(--green-forest) !important; 
+    border: none !important; 
+    padding: 0 !important; 
+    margin: 0 !important; 
+}
+
+.btn-nav { 
+    background: none; 
+    border: none; 
+    font-size: 1.1rem; 
+    cursor: pointer; 
+    color: var(--green-sage); 
+    padding: 5px 10px; 
+}
+
+/* Grid de 7 columnas perfectas representando los días de la semana */
+.calendar-grid { 
+    display: grid; 
+    grid-template-columns: repeat(7, 1fr); 
+    gap: 5px; 
+    text-align: center; 
+    font-size: 0.85rem; 
+}
+
+.calendar-day-header { 
+    font-weight: bold; 
+    color: var(--green-sage); 
+    padding-bottom: 5px; 
+}
+
+/* Celda base para cada día numérico */
 .calendar-day { 
-    padding: 10px 2px; border-radius: 6px; 
+    padding: 10px 2px; 
+    border-radius: 6px; 
     background: var(--cal-day-bg);
     color: var(--text-dark);
-    min-height: 35px; display: flex; flex-direction: column; justify-content: space-between; 
-    cursor: pointer; position: relative; box-sizing: border-box;
+    min-height: 35px; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between; 
+    cursor: pointer; 
+    position: relative; 
+    box-sizing: border-box;
     transition: all 0.2s;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 1 / 1; /* Obliga a que las celdas sean cuadradas sin importar el ancho */
 }
-.calendar-day:hover { filter: brightness(0.92); }
 
-/* Sincronización de celdas con el mapa de variables del tema */
+.calendar-day:hover { 
+    filter: brightness(0.92); /* Oscurece u aclara ligeramente la celda según el fondo base */
+}
+
+/* Clases de sincronización que inyectará JS según la lógica de datos */
 .calendar-day.has-event { background-color: var(--cal-event-bg); border: 1px solid var(--cal-event-border); color: var(--cal-event-text); }
 .calendar-day.has-log { background-color: var(--cal-log-bg); border: 1px solid var(--cal-log-border); color: var(--cal-log-text); }
 .calendar-day.has-both { background-color: var(--cal-both-bg); border: 1px solid var(--cal-both-border); color: var(--cal-both-text); }
 
-/* Borde de Hoy limpio y visible en todo entorno */
+/* Indicador visual de alta prioridad: El día de hoy */
 .calendar-day.is-today {
     border: 2px solid var(--cal-today-border) !important;
     background-color: var(--cal-today-bg) !important;
@@ -335,17 +555,92 @@ body {
     font-weight: bold;
     opacity: 1;
 }
+
 .day-number { font-size: 0.85rem; font-weight: 600; }
 .day-dots { font-size: 0.75rem; font-weight: bold; line-height: 0.5; }
 
-/* MODALES E INPUTS ASEGURADOS PARA MODO OSCURO */
-.modal { display: none; position: fixed; z-index: 100; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.4); backdrop-filter: blur(2px); }
-.modal-content { background-color: var(--card-bg); margin: 6% auto; padding: 30px; width: 90%; max-width: 500px; border-radius: 12px; border: 1px solid var(--border-soft); color: var(--text-dark); }
-.close-modal { float: right; font-size: 24px; cursor: pointer; color: var(--text-muted); }
-.modal label { display: block; margin-top: 12px; font-size: 0.9rem; font-weight: 600; color: var(--green-forest); }
-.modal input, .modal select, .modal-content textarea { width: 100%; padding: 10px; margin-top: 5px; box-sizing: border-box; border: 1px solid var(--border-soft); border-radius: 6px; background: var(--bg-cozy); color: var(--text-dark); }
-.modal select option { background-color: var(--card-bg); color: var(--text-dark); }
+/* ==========================================================================
+   8. VENTANAS MODALES E INPUTS SEGUROS PARA MODO OSCURO
+   ========================================================================== */
 
-.ambitos-lista-gestion { display: flex; flex-direction: column; gap: 15px; max-height: 380px; overflow-y: auto; }
-.ambito-item-card { background: var(--bg-cozy); border: 1px solid var(--border-soft); border-radius: 8px; padding: 15px; }
-.ambito-main-row { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-soft); padding-bottom: 8px; margin-bottom: 10px;}
+/* Fondo oscuro translúcido que bloquea el dashboard */
+.modal { 
+    display: none; 
+    position: fixed; 
+    z-index: 100; 
+    left: 0; top: 0; 
+    width: 100%; height: 100%; 
+    background-color: rgba(0,0,0,0.4); 
+    backdrop-filter: blur(2px); /* Efecto cristal esmerilado moderno */
+}
+
+/* Caja de contenido del modal */
+.modal-content { 
+    background-color: var(--card-bg); 
+    margin: 6% auto; 
+    padding: 30px; 
+    width: 90%; 
+    max-width: 500px; 
+    border-radius: 12px; 
+    border: 1px solid var(--border-soft); 
+    color: var(--text-dark); 
+}
+
+.close-modal { 
+    float: right; 
+    font-size: 24px; 
+    cursor: pointer; 
+    color: var(--text-muted); 
+}
+
+.modal label { 
+    display: block; 
+    margin-top: 12px; 
+    font-size: 0.9rem; 
+    font-weight: 600; 
+    color: var(--green-forest); 
+}
+
+/* Garantía para Modo Oscuro: al usar var(--bg-cozy) y var(--text-dark),
+   los campos de texto se vuelven oscuros automáticamente en temas oscuros, evitando texto invisible */
+.modal input, .modal select, .modal-content textarea { 
+    width: 100%; 
+    padding: 10px; 
+    margin-top: 5px; 
+    box-sizing: border-box; 
+    border: 1px solid var(--border-soft); 
+    border-radius: 6px; 
+    background: var(--bg-cozy); 
+    color: var(--text-dark); 
+}
+
+/* Mantiene las opciones nativas de los selects legibles en cualquier sistema */
+.modal select option { 
+    background-color: var(--card-bg); 
+    color: var(--text-dark); 
+}
+
+/* Vista de gestión avanzada de Ámbitos (Scroll interno si hay muchos elementos) */
+.ambitos-lista-gestion { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+    max-height: 380px; 
+    overflow-y: auto; 
+}
+
+.ambito-item-card { 
+    background: var(--bg-cozy); 
+    border: 1px solid var(--border-soft); 
+    border-radius: 8px; 
+    padding: 15px; 
+}
+
+.ambito-main-row { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    border-bottom: 1px solid var(--border-soft); 
+    padding-bottom: 8px; 
+    margin-bottom: 10px;
+}
